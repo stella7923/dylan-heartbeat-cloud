@@ -28,4 +28,4 @@ crons = ["* * * * *"]
 
 [[kv_namespaces]]
 binding = "CONFIG"
-id = "704fcc2cfdf3435d9e7f5d1044384121"
+id = "0daf748c0da7487fad946075f4be2f8e"
